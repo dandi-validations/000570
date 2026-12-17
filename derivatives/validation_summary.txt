@@ -1,0 +1,14 @@
+--- Validation Summary ---
+Total issues: 2524
+By severity:
+  ERROR: 465
+  WARNING: 1904
+  INFO: 155
+By validator:
+  nwbinspector: 1904
+  pynwb: 465
+  dandi: 155
+By standard:
+  N/A: 1904
+  NWB: 465
+  DANDI-LAYOUT: 155
